@@ -2,25 +2,84 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- REQUIRED FOR MOBILE-FIRST -->
   <title>My Interactive Profile</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Telma's Profile</h1>
-    <img src="AGST7365 (3).jpg" alt="Telma's photo" width="150">
-  </header>
 
-  <section>
-    <h2>About Me</h2>
-    <p>I am FUBIH TELMA AMBE and i am a software engineering student love learning and creating codes 💻</p>
-    <button id="toggleBtn">Show More About Me</button>
+  <div class="container">
+    
+    <!-- 1. NAME IN A BOX -->
+    <header class="profile-box">
+      <h1>Telma's Profile</h1>
+      <img src="AGST7365 (3).jpg" alt="Telma's photo" class="profile-pic">
+      <h2>FUBIH TELMA AMBE</h2>
+    </header>
 
-    <div id="moreInfo" style="display: none;">
-      <p>✨ Hobbies: Reading, Coding, Baking, watching movies</p>
-      <p>✨ Goal: Build websites that are clean and trusted that help people in the community today</p>
-    </div>
-  </section>
+    <!-- 2. ABOUT ME IN A BOX -->
+    <section class="about-box">
+      <h2>About Me</h2>
+      <p>I am FUBIH TELMA AMBE and I am a software engineer</p>
+      <button id="toggleBtn">Show More About Me</button>
+
+      <div id="moreInfo" style="display: none;">
+        <!-- 3. EACH ITEM IN ITS OWN BOX - GRID SECTION -->
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>✨ Hobbies</h3>
+            <p>Reading</p>
+            <p>Coding</p>
+            <p>Singing</p>
+          </div>
+
+          <div class="info-card">
+            <h3>🎯 Goal</h3>
+            <p>Become a full-stack developer</p>
+          </div>
+
+          <div class="info-card">
+            <h3>📖 Favorite Verse</h3>
+            <p>Philippians 4:13</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TRACKS SECTION -->
+    <section class="tracks-box">
+      <h2>My Tracks</h2>
+      <div class="tracks-grid">
+        <div class="track-card">HTML & CSS</div>
+        <div class="track-card">JavaScript</div>
+        <div class="track-card">Git & GitHub</div>
+        <div class="track-card">Responsive Design</div>
+      </div>
+    </section>
+
+    <!-- 5. NEW REQUIRED GRID SECTION: PROJECTS GALLERY -->
+    <section class="projects-box">
+      <h2>My Projects Gallery</h2>
+      <div class="projects"> <!-- THIS IS YOUR REQUIRED CSS GRID -->
+        <div class="project-card">
+          <img src="project1.jpg" alt="Project 1">
+          <h3>Portfolio Website</h3>
+          <p>Built with HTML, CSS, JS</p>
+        </div>
+        <div class="project-card">
+          <img src="project2.jpg" alt="Project 2">
+          <h3>Calculator App</h3>
+          <p>JavaScript logic project</p>
+        </div>
+        <div class="project-card">
+          <img src="project3.jpg" alt="Project 3">
+          <h3>Responsive Blog</h3>
+          <p>Mobile-first design</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
 
   <script src="script.js"></script>
 </body>
