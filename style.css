@@ -100,3 +100,21 @@ button:hover { background: #4f46e5; }
   .tracks-grid { grid-template-columns: repeat(4, 1fr); } /* 4 tracks */
   .projects { grid-template-columns: repeat(3, 1fr); } /* 3 projects */
 }
+.widget-box {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 30px;
+  color: white;
+}
+
+.widget-box h2 { margin-bottom: 15px; }
+.widget-box .quote-text { font-style: italic; font-size: 1.1rem; }
+.widget-box .quote-author { color: #93c5fd; font-weight: bold; margin: 10px 0 15px; }
+
+#new-quote {
+  background: #3b82f6; color: white; border: none; 
+  padding: 8px 16px; border-radius: 8px; cursor: pointer;
+}
+#new-quote:hover { background: #2563eb; }
